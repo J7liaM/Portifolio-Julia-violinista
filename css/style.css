@@ -1,0 +1,391 @@
+
+/* =========================================
+   IMPORTAÇÃO DE FONTES
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap');
+
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #F8F3ED;
+    color: #493632;
+    font: 15px/1.8 Montserrat, Arial, sans-serif;
+}
+
+
+/* =========================================
+   TIPOGRAFIA
+========================================= */
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(40px, 5.5vw, 76px);
+    margin: 18px 0;
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 50px);
+    margin: 12px 0 24px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+em {
+    color: #784C50;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   CABEÇALHO E NAVEGAÇÃO
+========================================= */
+
+header {
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #E8D8CD;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+
+/* Identidade visual da marca */
+
+.brand {
+    font: 25px Georgia, serif;
+}
+
+.brand small {
+    display: block;
+    font: 10px Montserrat, Arial;
+    letter-spacing: 4px;
+}
+
+
+/* =========================================
+   ESTRUTURA DAS SEÇÕES
+========================================= */
+
+section {
+    padding: 70px 7%;
+}
+
+.split {
+    display: grid;
+    gap: 45px;
+    grid-template-columns: 1fr;
+    align-items: center;
+}
+
+
+/* =========================================
+   SEÇÃO INICIAL / HERO
+========================================= */
+
+.hero img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 58% center;
+    border: 8px solid #FFFAF5;
+    outline: 1px solid #D9AEB5;
+}
+
+
+/* Configuração geral das imagens */
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   COMPONENTES REUTILIZÁVEIS
+========================================= */
+
+/* Subtítulos das seções */
+
+.label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #784C50;
+}
+
+
+/* Botões */
+
+.btn {
+    display: inline-block;
+    background: #784C50;
+    color: white;
+    padding: 15px 23px;
+    margin-top: 12px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+    border: 0;
+}
+
+
+/* =========================================
+   CORES DE FUNDO DAS SEÇÕES
+========================================= */
+
+.white {
+    background: #FFFCF8;
+}
+
+.nude {
+    background: #E8D8CD;
+}
+
+.dark {
+    background: #493632;
+    color: #F8F3ED;
+}
+
+.dark .label {
+    color: #D9AEB5;
+}
+
+.dark .btn {
+    background: #D9AEB5;
+    color: #493632;
+}
+
+
+/* =========================================
+   SEÇÃO DE SERVIÇOS
+========================================= */
+
+.cards,
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #E8D8CD;
+    padding: 26px;
+    background: #FFFCF8;
+}
+
+
+/* =========================================
+   SEÇÃO DE REPERTÓRIO
+========================================= */
+
+.genres {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 720px;
+}
+
+.genres li {
+    border: 1px solid #784C5060;
+    padding: 14px 18px;
+    background: #F8F3ED;
+}
+
+
+/* =========================================
+   SEÇÃO DE GALERIA
+========================================= */
+
+.gallery img {
+    aspect-ratio: 4 / 5;
+}
+
+.gallery figure {
+    margin: 0;
+}
+
+.gallery figcaption {
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+
+/* Espaço reservado para futuras imagens */
+
+.pending {
+    aspect-ratio: 4 / 5;
+    display: grid;
+    place-items: center;
+    border: 1px dashed #784C50;
+    background: #E8D8CD;
+    color: #784C50;
+    text-align: center;
+}
+
+
+/* =========================================
+   FORMULÁRIO DE CONTATO
+========================================= */
+
+/* Organização dos campos */
+
+.fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 850px;
+}
+
+
+/* Rótulos dos campos */
+
+.fields label {
+    display: grid;
+    gap: 6px;
+    font-size: 12px;
+}
+
+
+/* Estilização dos campos */
+
+.fields input,
+.fields select,
+.fields textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #D9AEB5;
+    background: #F8F3ED;
+    color: #493632;
+    font: inherit;
+    border-radius: 0;
+}
+
+
+/* Campos que ocupam toda a largura */
+
+.wide {
+    grid-column: 1 / -1;
+}
+
+
+/* Mensagem informativa do formulário */
+
+#status {
+    font-size: 12px;
+    color: #E8D8CD;
+    margin-top: 14px;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+footer {
+    padding: 20px 7%;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   ACESSIBILIDADE
+========================================= */
+
+:focus-visible {
+    outline: 2px solid #D9AEB5;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+/* Computadores e telas maiores */
+
+@media (min-width: 760px) {
+
+    .split {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cards,
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* Tablets e dispositivos móveis */
+
+@media (max-width: 759px) {
+
+    section {
+        padding: 42px 6%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Celulares com telas menores */
+
+@media (max-width: 550px) {
+
+    .fields,
+    .genres {
+        grid-template-columns: 1fr;
+    }
+
+}
