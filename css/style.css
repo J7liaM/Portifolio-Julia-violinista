@@ -389,3 +389,108 @@ footer {
     }
 
 }
+
+/* =========================================
+   CONFIRMAÇÃO DE ENVIO DO FORMULÁRIO
+========================================= */
+
+.mensagem-sucesso {
+    max-width: 850px;
+    margin-top: 25px;
+    padding: 35px 25px;
+    border: 1px solid #D9AEB5;
+    background: rgba(217, 174, 181, 0.08);
+    text-align: center;
+    animation: aparecer 0.5s ease;
+}
+
+.mensagem-sucesso[hidden] {
+    display: none;
+}
+
+.icone-sucesso {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    border: 1px solid #D9AEB5;
+    border-radius: 50%;
+    color: #D9AEB5;
+    font-size: 30px;
+}
+
+.mensagem-sucesso h3 {
+    color: #F8F3ED;
+    margin: 15px 0;
+    font-size: 28px;
+}
+
+.mensagem-sucesso p {
+    color: #E8D8CD;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+/* Assinatura */
+
+.assinatura {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #D9AEB5;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+    color: #D9AEB5;
+}
+
+.assinatura small {
+    display: block;
+    margin-top: 5px;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 10px;
+    font-style: normal;
+    letter-spacing: 4px;
+}
+
+
+/* Estado de carregamento */
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+
+/* Mensagem de erro */
+
+#status.erro {
+    color: #FFB8B8;
+    font-weight: 500;
+}
+
+
+/* Animação de entrada */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+    .mensagem-sucesso {
+        animation: none;
+    }
+}
