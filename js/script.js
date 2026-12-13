@@ -70,6 +70,10 @@ formulario.addEventListener("submit", async function (event) {
         // Verifica a resposta do servidor
 
         const resultado = await resposta.json();
+        // Diagnóstico da resposta do FormSubmit
+
+         console.log("Status HTTP:", resposta.status);
+         console.log("Resposta do FormSubmit:", resultado);
 
         if (
             !resposta.ok ||
